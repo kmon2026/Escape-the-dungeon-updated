@@ -1,0 +1,22 @@
+body {
+background-color: black;
+text-align: center;
+}
+.text-color{
+color: white;
+}
+h1 {
+color: gold;
+}
+#won {
+background-color: green;
+}
+#loose {
+background-color: red;
+}
+img {
+    width: 480px;
+    max-width: 100%;
+    height: auto;
+    border: 5px solid white;
+}
